@@ -2,11 +2,9 @@
 
 <img width="1338" height="597" alt="image" src="https://github.com/user-attachments/assets/31ee74a2-ed80-4919-81bb-f29eaedcfc5c" />
 
-- Het tabben op de YouTube video is niet zichtbaar:
+- Het tabben op de YouTube video is niet zichtbaar (zie foto onderin). Er kan beter een tab-border komen zodat tenminste de border boven en onder de video te zien is en duidelijker wordt gemaakt dat je met je tab erop zit.
 
 <img width="1347" height="539" alt="image" src="https://github.com/user-attachments/assets/84842e7b-8886-4919-b3e5-10e11edaab86" />
-
-Er kan beter een tab-border komen zodat tenminste de border boven en onder de video te zien is en duidelijker wordt gemaakt dat je met je tab erop zit.
 
 - Het tabben op "Les aanbod", witruimte tussen de twee borders (1 van de border van het linkje en de andere van het tabben) kan ietsje groter zijn voor meer duidelijkheid of de tab-border kan ietsje dikker.
 
