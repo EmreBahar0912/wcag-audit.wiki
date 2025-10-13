@@ -1,8 +1,6 @@
-- Het tabben bij de navigatie kan duidelijker gemaakt worden. Bijvoorbeeld hier:
+- Het tabben bij de navigatie kan duidelijker gemaakt worden (zie foto onderin). Linksonderin het scherm kun je zien dat ik m'n tab op "huisregels" zit. Maar als je bij de navigatie kijkt naar huisregels dan is het niet duidelijk te zien dat ik met mijn tab daadwerkelijk daarop zit. Je ziet alleen 1 zwarte lijn boven huisregels staan. Ik zou dit oplossen door een hover toe te voegen met een grijs getinte background color, dat maakt het tabben zichtbaarder voor de gebruiker.
 
 <img width="1338" height="597" alt="image" src="https://github.com/user-attachments/assets/31ee74a2-ed80-4919-81bb-f29eaedcfc5c" />
-
-Linksonderin het scherm kun je zien dat ik m'n tab op "huisregels" zit. Maar als je bij de navigatie kijkt naar huisregels dan is het niet duidelijk te zien dat ik met mijn tab daadwerkelijk daarop zit. Je ziet alleen 1 zwarte lijn boven huisregels staan. Ik zou dit oplossen door een hover toe te voegen met een grijs getinte background color, dat maakt het tabben zichtbaarder voor de gebruiker.
 
 - Het tabben op de YouTube video is niet zichtbaar:
 
