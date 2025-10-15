@@ -25,5 +25,5 @@ Wat wel goed is is dat er een cursor-pointer aanwezig is.
 ***
 
 ## Footer
-
+- In de footer heb je ook een aantal linkjes (e-mail, de socials logo's en designteam naam), maar je kunt niet duidelijk zien dat het om linkjes gaat (dat kreeg ik ook uit de lighthouse test). Het beste zou zijn om een hover toe te voegen eraan, dat er bijvoorbeeld een streepje onder het link komt wanneer je met je muis eroverheen gaat.
 <img width="738" height="231" alt="image" src="https://github.com/user-attachments/assets/6f494d4b-270e-4648-b5f1-9d9189c514ec" />
