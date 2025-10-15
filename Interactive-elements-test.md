@@ -1,5 +1,3 @@
-# Interactive elements in de header
-
 ## Header
 - Er is een hover aanwezig bij het logo van de website. Als je met je muis erover heen gaat dan wordt de opacity lager:
 <img width="358" height="62" alt="image" src="https://github.com/user-attachments/assets/83658d0e-09f8-4d15-92ff-322059b3e131" />
