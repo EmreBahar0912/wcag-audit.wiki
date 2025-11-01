@@ -1,4 +1,4 @@
-- Score van de test:
+- Score van de test (website van mijn gym: https://www.brotherhoodhaarlem.nl/):
 
 <img width="609" height="265" alt="image" src="https://github.com/user-attachments/assets/d6c29828-2cfc-427a-a6af-c1e6fa591c60" />
 
