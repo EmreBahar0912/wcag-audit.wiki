@@ -1,0 +1,1 @@
+Het voorlezen met de screenreader gaat goed. Navigatiepunten worden voorgelezen, main inhoudt en ook de footer. Het gaat op volgorde af volgens het HTML bestand.
