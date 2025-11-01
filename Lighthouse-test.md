@@ -23,3 +23,63 @@
 <img width="327" height="313" alt="image" src="https://github.com/user-attachments/assets/e80c42f7-32ca-43b2-89bd-2e0b1725973c" />
 
 <img width="614" height="319" alt="image" src="https://github.com/user-attachments/assets/22d95cd0-1ce4-41ff-bd35-7fe09cdd4b12" />
+
+## Passed audits
+<img width="734" height="448" alt="image" src="https://github.com/user-attachments/assets/26d4b4ab-e6a5-498c-9516-d04ab8463877" />
+<img width="724" height="451" alt="image" src="https://github.com/user-attachments/assets/4c0f52b5-963a-4a77-9acf-621dfac81f7d" />
+<img width="758" height="239" alt="image" src="https://github.com/user-attachments/assets/5240707d-eb67-413a-9f28-3d74ec6fdf92" />
+
+## Uitleg
+- aria- attributes match their roles:
+  De ARIA-attributen passen goed bij de onderdelen waarop ze staan.
+
+- aria-hidden="true" is not on the <body>:
+  De hele pagina is niet per ongeluk onzichtbaar gemaakt voor schermlezers.
+
+- roles have all required aria- attributes:
+  Alle elementen met een rol hebben ook de juiste extra informatie.
+
+- aria- attributes have valid values / are valid and not misspelled:
+  Er zijn geen typefouten of verkeerde waarden in de ARIA-attributen.
+
+- ARIA attributes are used as specified for the element's role:
+  ARIA wordt op de juiste manier gebruikt en niet verkeerd toegepast.
+
+- Uses ARIA roles only on compatible elements:
+  Er staan geen ARIA-rollen op elementen die dat niet ondersteunen.
+
+- Deprecated ARIA roles were not used:
+  Oude of verouderde ARIA-rollen zijn niet gebruikt.
+
+- Image elements have alt attributes:
+  Elke afbeelding heeft een alt-tekst voor toegankelijkheid.
+
+- Image elements do not have alt attributes that are redundant text:
+  De alt-tekst herhaalt niet wat er al in de tekst staat.
+
+- Document has a <title> element:
+  De pagina heeft een titel in de browser-tab.
+
+- html element has a lang attribute (and valid value):
+  De taal van de pagina is goed ingesteld, bijvoorbeeld lang="nl".
+
+- frame or iframe elements have a title:
+  Ingesloten frames hebben een titel zodat schermlezers weten wat erin zit.
+
+- Links have a discernible name:
+  Alle links hebben een duidelijke tekst en niet alleen een icoon zonder naam.
+
+- Lists contain only <li> elements:
+  In lijsten staan alleen list items en geen vreemde elementen.
+
+- List items are contained within <ul>, <ol> of <menu>:
+  Alle li-elementen zitten netjes in een lijst en niet los in de HTML.
+
+- Touch targets have sufficient size and spacing:
+  Knoppen en links zijn groot genoeg om makkelijk aan te tikken.
+
+- Skip links are focusable:
+  De “skip to content”-link werkt en je kunt er met tab naartoe.
+
+- user-scalable="no" is not used in the meta viewport element:
+  Gebruikers kunnen inzoomen; de site blokkeert dat niet.
